@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apple Checkout - Bootstrap</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= HERO ========================= -->
+
+    <header class="hero">
+    <div class="overlay">
+        <div class="header-content">
+            <h1 class="fw-bold text-white">Checkout</h1>
+
+            <span class="badge rounded-pill cart-badge">
+                3 ITEMS
+            </span>
+
+        </div>
+    </div>
+    </header>
+
+    <!-- ========================= CHECKOUT ========================= -->
+
+    <main class="container checkout-wrapper">
+
+        <div class="row g-0 shadow-lg rounded-4 overflow-hidden">
+
+            <!-- ================= LEFT PANEL ================= -->
+
+            <section class="col-lg-6 cart-section p-4 p-lg-5">
+
+                <!-- Product 1 -->
+
+                <article class="product d-flex justify-content-between mb-4">
+
+                    <div class="d-flex gap-3">
+
+                        <div class="product-image">
+
+                            <img src="images/Gold.png" class="img-fluid" alt="iPhone 12 Pro">
+
+                        </div>
+
+                        <div class="product-details">
+
+                            <h3>iPhone 12 Pro</h3>
+
+                            <p class="mb-1">Golden</p>
+
+                            <small>x 1</small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-auto text-end justify-content-end">
+
+                        <h4>$999.00</h4>
+
+                        <button class="btn btn-link remove-btn p-0">
+
+                            &times;
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- Product 2 -->
+
+                <article class="product d-flex justify-content-between mb-4">
+
+                    <div class="d-flex gap-3">
+
+                        <div class="product-image">
+
+                            <img src="images/Apple-watch.png" class="img-fluid" alt="Apple Watch">
+
+                        </div>
+
+                        <div class="product-details">
+
+                            <h3>Apple Watch</h3>
+
+                            <p class="mb-1">Blue</p>
+
+                            <small>x 1</small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-auto text-end justify-content-end">
+
+                        <h4>$399.00</h4>
+
+                        <button class="btn btn-link remove-btn p-0">
+
+                            &times;
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- Product 3 -->
+
+                <article class="product d-flex justify-content-between border-bottom pb-4 mb-4">
+
+                    <div class="d-flex gap-3">
+
+                        <div class="product-image">
+
+                            <img src="images/imac.png" class="img-fluid" alt="iMac">
+
+                        </div>
+
+                        <div class="product-details">
+
+                            <h3>iMac</h3>
+
+                            <p class="mb-1">Green</p>
+
+                            <small>x 1</small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-auto text-end justify-content-end">
+
+                        <h4>$1199.00</h4>
+
+                        <button class="btn btn-link remove-btn p-0">
+
+                            &times;
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- Coupon -->
+
+                <div class="row g-2 mb-4">
+
+                    <div class="col">
+
+                        <input type="text" class="form-control" placeholder="Enter coupon code">
+
+                    </div>
+
+                    <div class="col-auto">
+
+                        <button class="btn btn-dark px-4 h-100">
+
+                            Apply Coupon
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Totals -->
+
+                <div class="totals">
+
+                    <div class="d-flex justify-content-between mb-3">
+
+                        <span>Sub Total</span>
+
+                        <span>$2597.00</span>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between mb-3">
+
+                        <span>Tax</span>
+
+                        <span>$623.28</span>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between fw-bold fs-5">
+
+                        <span>Total</span>
+
+                        <span>$3220.28</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ================= RIGHT PANEL START ================= -->
+
+            <section class="col-lg-6 contact-section p-4 p-lg-5">
+
+                <h2 class="fw-bold mb-4">
+
+                    Contact Information
+
+                </h2>
+
+                <form>
+                    <!-- Full Name -->
+
+                    <div class="mb-4">
+
+                        <label for="fullName" class="form-label">
+
+                            First &amp; Last Name
+
+                        </label>
+
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter first & last name"
+                            required>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="mb-4">
+
+                        <label for="email" class="form-label">
+
+                            Email Address
+
+                        </label>
+
+                        <input type="email" class="form-control" id="email" placeholder="Enter email address" required>
+
+                    </div>
+
+                    <!-- Country & Postal Code -->
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+
+                            <label for="country" class="form-label">
+
+                                Country
+
+                            </label>
+
+                            <select id="country" class="form-select" required>
+
+                                <option value="" selected disabled>Select a country</option>
+                                <option>Australia</option>
+                                <option>Canada</option>
+                                <option>Finland</option>
+                                <option>Nigeria</option>
+                                <option>United Kingdom</option>
+                                <option>United States</option>
+                                <option>United Arab Emirates</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label for="postal" class="form-label">
+
+                                Postal Code
+
+                            </label>
+
+                            <input type="text" class="form-control" id="postal" value="00270" required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Continue Button -->
+
+                    <button type="submit" class="btn btn-dark btn-lg w-100 py-3 mt-2">
+
+                        Continue
+
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- END RIGHT PANEL -->
+
+        </div>
+
+    </main>
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
